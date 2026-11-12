@@ -8,10 +8,12 @@
 
 /* Begin PBXBuildFile section */
 		83A4D501309378AF0092187B /* ThemeKit in Frameworks */ = {isa = PBXBuildFile; productRef = 83A4D500309378AF0092187B /* ThemeKit */; };
+		83CC932A30A62BE4006D04B6 /* CardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83CC932930A62BE4006D04B6 /* CardView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		8318D7F630910D1A009A1757 /* Scrumdinger.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Scrumdinger.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		83CC932930A62BE4006D04B6 /* CardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -35,6 +37,7 @@
 		8318D7ED30910D1A009A1757 = {
 			isa = PBXGroup;
 			children = (
+				83CC932930A62BE4006D04B6 /* CardView.swift */,
 				8318D7F830910D1A009A1757 /* Scrumdinger */,
 				8318D7F730910D1A009A1757 /* Products */,
 			);
@@ -121,6 +124,7 @@
 		8318D7F230910D1A009A1757 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			files = (
+				83CC932A30A62BE4006D04B6 /* CardView.swift in Sources */,
 			);
 		};
 /* End PBXSourcesBuildPhase section */
