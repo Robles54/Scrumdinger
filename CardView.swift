@@ -14,12 +14,20 @@ struct CardView: View {
         VStack (alignment: .leading){
             Text(scrum.title)
                 .font(.headline)
+                .accessibilityAddTraits(.isHeader)
             Spacer()
             HStack{
                 Label("\(scrum.attendees.count)", systemImage: "person.3")
-                Label("Label", systemImage: "clock")
+                    .accessibilityLabel("\(scrum.attendees.count) attendees")
+                Spacer()
+                Label("\(scrum.attendees.count)", systemImage: "clock")
+                    .accessibilityLabel("\(scrum.lengthInMinutes) meeting time")
+                    .labelStyle(.trailingIcon)
             }
+            .font(.caption)
         }
+        .padding()
+        .foregroundColor(scrum.theme.accentColor)
     }
 }
 
