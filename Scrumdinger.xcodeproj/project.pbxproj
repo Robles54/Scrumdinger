@@ -7,18 +7,12 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		8357114C30E5812000F7EBE9 /* DetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8357114B30E5812000F7EBE9 /* DetailView.swift */; };
 		83A4D501309378AF0092187B /* ThemeKit in Frameworks */ = {isa = PBXBuildFile; productRef = 83A4D500309378AF0092187B /* ThemeKit */; };
-		83CC932A30A62BE4006D04B6 /* CardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83CC932930A62BE4006D04B6 /* CardView.swift */; };
-		83D49B6B30D9777400A46C65 /* ScrumView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83D49B6A30D9777400A46C65 /* ScrumView.swift */; };
 		83FEE77D30D975BD000FD60A /* TrailingIconLabelStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83FEE77C30D975BD000FD60A /* TrailingIconLabelStyle.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		8318D7F630910D1A009A1757 /* Scrumdinger.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Scrumdinger.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		8357114B30E5812000F7EBE9 /* DetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailView.swift; sourceTree = "<group>"; };
-		83CC932930A62BE4006D04B6 /* CardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardView.swift; sourceTree = "<group>"; };
-		83D49B6A30D9777400A46C65 /* ScrumView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScrumView.swift; sourceTree = "<group>"; };
 		83FEE77C30D975BD000FD60A /* TrailingIconLabelStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrailingIconLabelStyle.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -26,6 +20,11 @@
 		8318D7F830910D1A009A1757 /* Scrumdinger */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = Scrumdinger;
+			sourceTree = "<group>";
+		};
+		8320A91230E5B00300B53AF5 /* Views */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Views;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -43,9 +42,7 @@
 		8318D7ED30910D1A009A1757 = {
 			isa = PBXGroup;
 			children = (
-				83CC932930A62BE4006D04B6 /* CardView.swift */,
-				83D49B6A30D9777400A46C65 /* ScrumView.swift */,
-				8357114B30E5812000F7EBE9 /* DetailView.swift */,
+				8320A91230E5B00300B53AF5 /* Views */,
 				83FEE77C30D975BD000FD60A /* TrailingIconLabelStyle.swift */,
 				8318D7F830910D1A009A1757 /* Scrumdinger */,
 				8318D7F730910D1A009A1757 /* Products */,
@@ -75,6 +72,7 @@
 			);
 			fileSystemSynchronizedGroups = (
 				8318D7F830910D1A009A1757 /* Scrumdinger */,
+				8320A91230E5B00300B53AF5 /* Views */,
 			);
 			name = Scrumdinger;
 			packageProductDependencies = (
@@ -133,9 +131,6 @@
 		8318D7F230910D1A009A1757 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			files = (
-				83CC932A30A62BE4006D04B6 /* CardView.swift in Sources */,
-				8357114C30E5812000F7EBE9 /* DetailView.swift in Sources */,
-				83D49B6B30D9777400A46C65 /* ScrumView.swift in Sources */,
 				83FEE77D30D975BD000FD60A /* TrailingIconLabelStyle.swift in Sources */,
 			);
 		};
