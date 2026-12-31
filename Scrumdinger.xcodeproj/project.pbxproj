@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		8320A93130E5FCF700B53AF5 /* TimerKit in Frameworks */ = {isa = PBXBuildFile; productRef = 8320A93030E5FCF700B53AF5 /* TimerKit */; };
 		83A4D501309378AF0092187B /* ThemeKit in Frameworks */ = {isa = PBXBuildFile; productRef = 83A4D500309378AF0092187B /* ThemeKit */; };
 		83FEE77D30D975BD000FD60A /* TrailingIconLabelStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83FEE77C30D975BD000FD60A /* TrailingIconLabelStyle.swift */; };
 /* End PBXBuildFile section */
@@ -34,6 +35,7 @@
 			isa = PBXFrameworksBuildPhase;
 			files = (
 				83A4D501309378AF0092187B /* ThemeKit in Frameworks */,
+				8320A93130E5FCF700B53AF5 /* TimerKit in Frameworks */,
 			);
 		};
 /* End PBXFrameworksBuildPhase section */
@@ -77,6 +79,7 @@
 			name = Scrumdinger;
 			packageProductDependencies = (
 				83A4D500309378AF0092187B /* ThemeKit */,
+				8320A93030E5FCF700B53AF5 /* TimerKit */,
 			);
 			productName = Scrumdinger;
 			productReference = 8318D7F630910D1A009A1757 /* Scrumdinger.app */;
@@ -108,6 +111,7 @@
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
 				83A4D4FF309378AF0092187B /* XCLocalSwiftPackageReference "ThemeKit" */,
+				8320A92F30E5FCF700B53AF5 /* XCLocalSwiftPackageReference "TimerKit" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 8318D7F730910D1A009A1757 /* Products */;
@@ -346,6 +350,10 @@
 /* End XCConfigurationList section */
 
 /* Begin XCLocalSwiftPackageReference section */
+		8320A92F30E5FCF700B53AF5 /* XCLocalSwiftPackageReference "TimerKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = TimerKit;
+		};
 		83A4D4FF309378AF0092187B /* XCLocalSwiftPackageReference "ThemeKit" */ = {
 			isa = XCLocalSwiftPackageReference;
 			relativePath = ThemeKit;
@@ -353,6 +361,10 @@
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		8320A93030E5FCF700B53AF5 /* TimerKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TimerKit;
+		};
 		83A4D500309378AF0092187B /* ThemeKit */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = ThemeKit;
